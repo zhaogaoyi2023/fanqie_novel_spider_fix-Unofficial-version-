@@ -1,0 +1,11 @@
+# 不再锁定具体小版本，使用 >= 下限以保证兼容新旧 Python
+fonttools>=4.55.3
+lxml>=5.3.0
+requests>=2.28.0
+ddddocr>=1.5.6
+pillow>=9.0.0
+brotli>=1.0.0
+
+# 可选：Playwright 高级方案（绕过 a_bogus/msToken 签名，支持整本爬取）
+# 安装后还需执行：playwright install chromium
+playwright>=1.40.0
